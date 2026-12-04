@@ -26,12 +26,6 @@
   },
   {
    "tur": "resim",
-   "cikis": "img/c_bos.jpg",
-   "prompt": "1872, close-up of an empty wooden cradle of two curved wooden chocks on top of the main cargo hatch of a 19th century sailing ship deck, clearly nothing resting in it, cut loose ropes hanging, wet planks, grey stormy sky, eerie and empty, cinematic, realistic, film grain, absolutely no boat, no dinghy, no tub, no people, no text",
-   "boyut": "portrait_16_9"
-  },
-  {
-   "tur": "resim",
    "cikis": "img/c_sonda.jpg",
    "prompt": "1872, close-up on wet wooden ship deck planks: a long iron sounding rod with a knotted measuring line lying beside parts of a disassembled old brass and wood hand pump, grey daylight, tense, cinematic, realistic, film grain, no people, no text, no letters, no numbers, no signs",
    "boyut": "portrait_16_9"

@@ -1,16 +1,5 @@
 [
  {
-  "slug": "2026-11-14-mincemeat",
-  "font": "Anton",
-  "palet": "buz",
-  "ton": "kontrast",
-  "konum": 640,
-  "grup": 3,
-  "ilerleme": true,
-  "tanecik": true,
-  "vinyet": true
- },
- {
   "slug": "2026-11-14-nusret",
   "font": "Archivo Black",
   "palet": "kor",
@@ -127,6 +116,17 @@
   "ton": "soguk",
   "konum": 560,
   "grup": 3,
+  "ilerleme": false,
+  "tanecik": true,
+  "vinyet": true
+ },
+ {
+  "slug": "2026-12-04-mary-celeste",
+  "font": "Bebas Neue",
+  "palet": "sari",
+  "ton": "sicak",
+  "konum": 640,
+  "grup": 2,
   "ilerleme": false,
   "tanecik": true,
   "vinyet": true

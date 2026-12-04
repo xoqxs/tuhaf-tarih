@@ -4,40 +4,147 @@
  "seri_rozet": "",
  "duygu": "merak",
  "tempo": 1.08,
- "kapak": ["On kişi", "iz bırakmadı"],
- "vurgu_sahneleri": [0, 3],
- "ses": {"voice_id": "t8fOU8zfPVWFYN34BllH", "model": "eleven_v3"},
+ "kapak": [
+  "On kişi",
+  "iz bırakmadı"
+ ],
+ "vurgu_sahneleri": [
+  0,
+  3
+ ],
+ "ses": {
+  "voice_id": "t8fOU8zfPVWFYN34BllH",
+  "model": "eleven_v3"
+ },
  "kapak_sure": 1.3,
  "kuyruk": 0.25,
  "ozet": "1872'de New York'tan Cenova'ya alkol yüküyle çıkan Amerikan brigantini Mary Celeste, bir ay kadar sonra Azorlar açıklarında Dei Gratia adlı gemi tarafından sürüklenirken bulundu. Gemi denize elverişliydi, yük ve eşyalar büyük ölçüde yerindeydi ama gemideki on kişiden hiçbiri yoktu; filika, gemi belgeleri ve seyir aletleri eksikti. En güçlü teori, kaptan Briggs'in gemiyi batıyor sanıp herkesi filikaya bindirmesi. Hiçbiri bir daha görülmedi; gizem çözülmedi.",
- "eleven_muzik": {"prompt": "Lonely foggy North Atlantic at dawn, an eerie mystery theme: creaking wooden ship ambience feel, slow detuned music box melody over a low cello drone, distant foghorn-like brass swells, soft rolling ocean rhythm on brushed bass drum, a single tense harp glissando, haunting and unresolved, ending on a suspended chord that can loop. Instrumental only, no vocals.", "sure_ms": 34000},
+ "eleven_muzik": {
+  "prompt": "Lonely foggy North Atlantic at dawn, an eerie mystery theme: creaking wooden ship ambience feel, slow detuned music box melody over a low cello drone, distant foghorn-like brass swells, soft rolling ocean rhythm on brushed bass drum, a single tense harp glissando, haunting and unresolved, ending on a suspended chord that can loop. Instrumental only, no vocals.",
+  "sure_ms": 34000
+ },
  "sfx": [
-  {"dosya": "sfx_whoosh.mp3", "sahne": 0, "ofset": 0.0, "sure": 1.2, "seviye": 0.4},
-  {"dosya": "sfx_whoosh.mp3", "sahne": 2, "ofset": 0.0, "sure": 1.2, "seviye": 0.38},
-  {"dosya": "sfx_darbe.mp3", "sahne": 3, "ofset": 0.05, "sure": 2.0, "seviye": 0.55}
+  {
+   "dosya": "sfx_whoosh.mp3",
+   "sahne": 0,
+   "ofset": 0.0,
+   "sure": 1.2,
+   "seviye": 0.4
+  },
+  {
+   "dosya": "sfx_whoosh.mp3",
+   "sahne": 2,
+   "ofset": 0.0,
+   "sure": 1.2,
+   "seviye": 0.38
+  },
+  {
+   "dosya": "sfx_darbe.mp3",
+   "sahne": 3,
+   "ofset": 0.05,
+   "sure": 2.0,
+   "seviye": 0.55
+  }
  ],
  "efekt_seviye": 0,
  "sahneler": [
-  {"metin": "Mary Celeste gemisindeki on kişi iz bırakmadan kayboldu.",
-   "gorseller": [{"klip": "klip/k_gemi.mp4"}, {"kart": {"ust": "kaybolan", "ana": "On kişi", "alt": "tek iz yok"}}]},
-  {"metin": "Başka bir gemi onu Atlantik'te sürüklenirken buldu.", "etiket": "Atlantik · 1872",
-   "gorseller": [{"klip": "klip/k_harita.mp4"}]},
-  {"metin": "Gemi sağlamdı, yükü yerindeydi ama kimse yoktu.",
-   "gorseller": [{"dosya": "img/c_ambar.jpg"}, {"dosya": "img/c_kamara.jpg"}]},
-  {"metin": "Filikası da kayıptı.",
-   "gorseller": [{"dosya": "img/c_bos.jpg"}]},
-  {"metin": "Kaptan gemiyi batıyor sanıp herkesi filikaya bindirmiş olabilir.",
-   "gorseller": [{"dosya": "img/c_sonda.jpg"}, {"klip": "klip/k_filika.mp4"}]},
-  {"metin": "Gemide eşi ve iki yaşındaki kızı da vardı.",
-   "gorseller": [{"dosya": "img/c_kamara.jpg", "duzen": "detay"}]},
-  {"metin": "Hiçbiri bir daha görülmedi. Bilinen tek gerçek şu:", "etiket": "Yarın: Silah taşımadan 75 kişiyi kurtaran asker",
-   "gorseller": [{"klip": "klip/k_gemi.mp4"}]}
+  {
+   "metin": "Mary Celeste gemisindeki on kişi iz bırakmadan kayboldu.",
+   "gorseller": [
+    {
+     "klip": "klip/k_gemi.mp4"
+    },
+    {
+     "kart": {
+      "ust": "kaybolan",
+      "ana": "On kişi",
+      "alt": "tek iz yok"
+     }
+    }
+   ]
+  },
+  {
+   "metin": "Başka bir gemi onu Atlantik'te sürüklenirken buldu.",
+   "etiket": "Atlantik · 1872",
+   "gorseller": [
+    {
+     "klip": "klip/k_harita.mp4"
+    }
+   ]
+  },
+  {
+   "metin": "Gemi sağlamdı, yükü yerindeydi ama kimse yoktu.",
+   "gorseller": [
+    {
+     "dosya": "img/c_ambar.jpg"
+    },
+    {
+     "dosya": "img/c_kamara.jpg"
+    }
+   ]
+  },
+  {
+   "metin": "Filikası da kayıptı.",
+   "gorseller": [
+    {
+     "kart": {
+      "ust": "eksik olan",
+      "ana": "Filika",
+      "alt": "tek ipucu"
+     }
+    }
+   ]
+  },
+  {
+   "metin": "Kaptan gemiyi batıyor sanıp herkesi filikaya bindirmiş olabilir.",
+   "gorseller": [
+    {
+     "dosya": "img/c_sonda.jpg"
+    },
+    {
+     "klip": "klip/k_filika.mp4"
+    }
+   ]
+  },
+  {
+   "metin": "Gemide eşi ve iki yaşındaki kızı da vardı.",
+   "gorseller": [
+    {
+     "dosya": "img/c_kamara.jpg",
+     "duzen": "detay"
+    }
+   ]
+  },
+  {
+   "metin": "Hiçbiri bir daha görülmedi. Bilinen tek gerçek şu:",
+   "etiket": "Yarın: Silah taşımadan 75 kişiyi kurtaran asker",
+   "gorseller": [
+    {
+     "klip": "klip/k_gemi.mp4"
+    }
+   ]
+  }
  ],
  "seo": {
   "baslik": "Mary Celeste Gemisi: 10 Kişi İz Bırakmadı #shorts",
   "aciklama": "Sence kaptan gemiyi neden terk etti? Yorumlara yaz.\n\nMary Celeste gemisi olayı, tarihin en ünlü hayalet gemi gizemidir: 1872'de New York'tan Cenova'ya alkol taşıyan Mary Celeste, bir ay kadar sonra Azorlar açıklarında Dei Gratia adlı gemi tarafından sürüklenirken bulundu. Gemi denize elverişliydi, yük ve eşyalar büyük ölçüde yerindeydi ama Kaptan Benjamin Briggs, eşi Sarah, iki yaşındaki kızları Sophia ve yedi tayfa yoktu; filika, gemi belgeleri ve seyir aletleri de kayıptı. En güçlü teoriye göre kaptan gemiyi batıyor sandı; on kişiden hiçbiri bir daha görülmedi.\n\nSeri: Gizemler ve Çözülen Sırlar #3 – tüm bölümler oynatma listesinde\nYarın: Desmond Doss – silah taşımadan 75 kişiyi kurtaran asker\n\nKaynaklar: Encyclopaedia Britannica, \"Mary Celeste\"; Royal Museums Greenwich, \"The mystery of the Mary Celeste\"\nGörseller: yapay zekâ ile üretilmiş canlandırmalardır (gerçek fotoğraf değildir). Harita: Natural Earth (kamu malı).\n\n#maryceleste #hayaletgemi #gizem #tarih #çözülemeyengizemler",
-  "etiketler": ["mary celeste", "mary celeste gemisi", "mary celeste olayı", "mary celeste 1872", "hayalet gemi", "hayalet gemiler", "terk edilmiş gemi", "çözülemeyen gizemler", "deniz gizemleri", "tarih", "belgesellerim"],
-  "kaynaklar": ["britannica.com – Mary Celeste", "rmg.co.uk – The mystery of the Mary Celeste"],
+  "etiketler": [
+   "mary celeste",
+   "mary celeste gemisi",
+   "mary celeste olayı",
+   "mary celeste 1872",
+   "hayalet gemi",
+   "hayalet gemiler",
+   "terk edilmiş gemi",
+   "çözülemeyen gizemler",
+   "deniz gizemleri",
+   "tarih",
+   "belgesellerim"
+  ],
+  "kaynaklar": [
+   "britannica.com – Mary Celeste",
+   "rmg.co.uk – The mystery of the Mary Celeste"
+  ],
   "sabit_yorum": "Gemiyi bulan Dei Gratia tayfası, ambarda yaklaşık bir metre su ve güvertede bir ambar sondası buldu; pompalardan biri de sökülmüştü. Sence kaptan paniğe mi kapıldı, yoksa gerçekten bir tehlike mi vardı? 👇"
  }
 }
