@@ -32,14 +32,14 @@ YouTube TR arama önerileri + arama sonuçlarındaki Shorts görüntülemeleri:
 - **Tutan başlık kalıpları (rakiplerde):** lakap + olay ("Çöl Kaplanı …"), "… nerede?", "… bulundu mu?", "X'i yenen …", "İki … de sağ çıkan adam", rakam + tek gece ("26 mayın, tek gece").
 
 ## ÖNCELİK SIRASI (havuzdan seçerken önce bunlar; oran ve seri kuralları geçerli)
-1. ~~Fahrettin Paşa~~ 2. ~~Cengiz Han'ın mezarı~~ 3. ~~Tsutomu Yamaguchi~~ 4. ~~Napolyon ve tavşanlar~~ 5. ~~Seyit Onbaşı~~ 6. ~~Entebbe Baskını~~ 7. ~~Vasili Arhipov~~ 8. ~~Mincemeat~~ 9. ~~Nusret~~ 10. ~~Büyük Firar~~ 11. ~~Valkür~~ 12. ~~Fatih gemileri karadan~~ 13. ~~Simo Häyhä~~ 14. ~~Stanislav Petrov~~ 15. Desmond Doss 16. Viyana kuşatması neden başarısız oldu? 17. ~~Dyatlov Geçidi~~ 18. Hayalet Ordu 19. ~~Malazgirt'te esir düşen imparator~~ 20. ~~Kut'ül Amare~~ 21. ~~Alcatraz'dan kaçış~~ 22. ~~Hitler neden İsviçre'ye saldırmadı?~~ 23. ~~Çar Bombası~~ 24. Cem Sultan 25. Kayıp Norfolk alayı
+1. ~~Fahrettin Paşa~~ 2. ~~Cengiz Han'ın mezarı~~ 3. ~~Tsutomu Yamaguchi~~ 4. ~~Napolyon ve tavşanlar~~ 5. ~~Seyit Onbaşı~~ 6. ~~Entebbe Baskını~~ 7. ~~Vasili Arhipov~~ 8. ~~Mincemeat~~ 9. ~~Nusret~~ 10. ~~Büyük Firar~~ 11. ~~Valkür~~ 12. ~~Fatih gemileri karadan~~ 13. ~~Simo Häyhä~~ 14. ~~Stanislav Petrov~~ 15. Desmond Doss (SIRADAKİ) 16. Viyana kuşatması neden başarısız oldu? 17. ~~Dyatlov Geçidi~~ 18. Hayalet Ordu 19. ~~Malazgirt'te esir düşen imparator~~ 20. ~~Kut'ül Amare~~ 21. ~~Alcatraz'dan kaçış~~ 22. ~~Hitler neden İsviçre'ye saldırmadı?~~ 23. ~~Çar Bombası~~ 24. Cem Sultan 25. Kayıp Norfolk alayı
 Savaş dışı seriler bu sıralamadan bağımsız, oranı korumak için araya girer.
 
 ## SIRADAKİ (ertesi günün konusu – her video bunu sonunda duyurur)
-- 2026-11-25: Mary Celeste: 1872'de Atlantik'te sürüklenirken bulunan, mürettebatı iz bırakmadan kaybolmuş gemi (seri: Gizemler ve Çözülen Sırlar, K #3). Çar Bombası videosu ekranda 'Yarın: Mürettebatı kaybolan hayalet gemi' diye duyurdu. KISA FORMAT. Heyecan testi: gizem (mürettebat neden gemiyi terk etti, hâlâ çözülmedi) + ölüm kalım (on kişi açık denizde kayboldu). SEO: 'mary celeste', 'mary celeste gemisi', 'mary celeste olayı' (öneri listesinde var). Bulunduğu tarih, gemideki yiyecek/su, eksik filika ve kaptan ailesi ayrıntısını iki kaynakla doğrula; efsane eklemelerini (sıcak çay, yarım yemek) gerçek gibi anlatma. Neden savaş dışı: son 10 videonun 9'u savaş, oran ~3/10 savaş dışı ister; F 7 günde 2 dolu, casusluk haftada 1 dolu.
+- 2026-12-05: Desmond Doss: silah taşımayı reddeden sıhhiye eri, Okinava'da (Mayıs 1945, Maeda yarı/'Hacksaw Ridge') yaralı askerleri tek tek uçurumdan indirerek kurtardı; Onur Madalyası (seri: Savaştan Sağ Kurtulanlar ve İnanılmaz Askerler, F #6). Mary Celeste videosu ekranda 'Yarın: Silah taşımadan 75 kişiyi kurtaran asker' diye duyurdu. KISA FORMAT. Heyecan testi: ölüm kalım (ateş altında tek başına) + zaman baskısı (bir gece/saatler). SEO: 'desmond doss', 'desmond doss true story', 'hacksaw ridge' (öneri listesinde var). 75 rakamını (resmî alıntı ~75, Doss'un tahmini 50) iki kaynakla doğrula; tartışmalıysa 'yaklaşık' de. Vahşet ayrıntısı YOK.
 
 ## Kanalda daha önce işlenmiş konular (TEKRAR YOK)
-Wojtek (savaşa katılan ayı) · Nyos Gölü · Neft Daşları · barutun icadı · Karasakal · patates cipsi · uçak çalan adam · Emu Savaşı · 38 dakikalık Zanzibar Savaşı · 1518 dans vebası · Pepsi'nin denizaltıları · Eyfel Kulesi'ni satan adam · koşu bandı · AK-47 · dondurma · espresso · Emily Rose · Mu kıtası · çöpteki bitcoin · Kola süper derin kuyusu · Boston pekmez seli · "ilk kitle imha silahı" · zorbalık · 1904 olimpiyat maratonu · Hiroo Onoda · Fahrettin Paşa · Cengiz Han'ın mezarı · Tsutomu Yamaguchi · Napolyon ve tavşanlar · Seyit Onbaşı · Entebbe Baskını · Vasili Arhipov · Dyatlov Geçidi · Mincemeat Operasyonu · Nusret · Büyük Firar (Stalag Luft III) · Fatih'in gemileri karadan yürütmesi · Alcatraz'dan kaçış · Hitler neden İsviçre'ye saldırmadı (Tannenbaum) · Malazgirt (Alparslan ve Romen Diyojen) · Simo Häyhä (Beyaz Ölüm) · Valkür (Hitler'e 20 Temmuz suikastı) · Stanislav Petrov (1983 yanlış alarm) · Kut'ül Amare (para teklifi ve teslim)
+Wojtek (savaşa katılan ayı) · Nyos Gölü · Neft Daşları · barutun icadı · Karasakal · patates cipsi · uçak çalan adam · Emu Savaşı · 38 dakikalık Zanzibar Savaşı · 1518 dans vebası · Pepsi'nin denizaltıları · Eyfel Kulesi'ni satan adam · koşu bandı · AK-47 · dondurma · espresso · Emily Rose · Mu kıtası · çöpteki bitcoin · Kola süper derin kuyusu · Boston pekmez seli · "ilk kitle imha silahı" · zorbalık · 1904 olimpiyat maratonu · Hiroo Onoda · Fahrettin Paşa · Cengiz Han'ın mezarı · Tsutomu Yamaguchi · Napolyon ve tavşanlar · Seyit Onbaşı · Entebbe Baskını · Vasili Arhipov · Dyatlov Geçidi · Mincemeat Operasyonu · Nusret · Büyük Firar (Stalag Luft III) · Fatih'in gemileri karadan yürütmesi · Alcatraz'dan kaçış · Hitler neden İsviçre'ye saldırmadı (Tannenbaum) · Malazgirt (Alparslan ve Romen Diyojen) · Simo Häyhä (Beyaz Ölüm) · Valkür (Hitler'e 20 Temmuz suikastı) · Stanislav Petrov (1983 yanlış alarm) · Kut'ül Amare (para teklifi ve teslim) · Çar Bombası · Mary Celeste
 
 ---------------------------------------------------------------- SAVAŞ / ASKERÎ (~%70)
 
@@ -104,7 +104,7 @@ Wojtek (savaşa katılan ayı) · Nyos Gölü · Neft Daşları · barutun icad�
 - [ ] "Deli" Jack Churchill: II. Dünya Savaşı'nda kılıç ve gaydayla savaşan subay
 - [ ] Adrian Carton de Wiart: "ölmeyen" general
 - [x] 2026-11-20 Simo Häyhä: "Beyaz Ölüm" ve Kış Savaşı (vahşet ayrıntısı yok)
-- [ ] Desmond Doss: silah taşımayı reddedip 75 kişiyi kurtaran asker
+- [ ] Desmond Doss: silah taşımayı reddedip 75 kişiyi kurtaran asker (SIRADAKİ 2026-12-05)
 - [ ] Witold Pilecki: Auschwitz'e gönüllü giren adam (saygılı dil)
 - [ ] Violet Jessop: Titanic, Olympic ve Britannic'ten kurtulan hemşire — "titanik"
 
@@ -158,7 +158,7 @@ Wojtek (savaşa katılan ayı) · Nyos Gölü · Neft Daşları · barutun icad�
 - [x] 2026-11-14 Dyatlov Geçidi ve 2021 çığ açıklaması
 - [ ] Somerton Adamı (Tamam Shud)
 - [ ] Antikythera düzeneği
-- [ ] Mary Celeste (SIRADAKİ 2026-11-25)
+- [x] 2026-12-04 Mary Celeste
 - [ ] Piri Reis haritası: "Antarktika" iddiası ve gerçek
 
 ## L. Absürt Olaylar
