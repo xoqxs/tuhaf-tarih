@@ -1,2 +1,13 @@
+tamam: img/c_kanca.jpg 876772
+tamam: img/c_ciftci.jpg 668661
+tamam: img/c_kafes.jpg 825989
+tamam: img/c_kosu.jpg 758069
+tamam: img/c_kirbac.jpg 747974
+tamam: img/c_araba.jpg 682718
+tamam: img/c_uzak.jpg 884916
+tamam: img/c_evcil.jpg 539773
+tamam: img/c_ac.jpg 687472
+tamam: img/c_ani.jpg 544628
+tamam: img/c_bakis.jpg 690484
 ::warning::klip/k_kafes.mp4 üretilemedi: FalClientHTTPError: [{'loc': ['body', 'image_url'], 'msg': 'The content could not be processed because it contained material flagged by a content checker.', 'type': 'content_policy_violation', 'url': 'https://docs.fal.ai/errors#content_policy_violation', 'input': {'prompt': 'Rabbits keep pouring out of the open cages a
-özet: 0 resim, 0 klip, 1 hata
+özet: 11 resim, 0 klip, 1 hata
