@@ -1,12 +1,52 @@
 {
  "ogeler": [
-  {"tur": "resim", "cikis": "img/c_gemi.jpg", "prompt": "1872, an empty two-masted wooden brigantine sailing ship drifting alone on the grey Atlantic Ocean, sails partly set and torn, nobody on deck, overcast sky, light sea mist, eerie and silent, cinematic wide shot, realistic, film grain, no people, no text, no flags", "boyut": "portrait_16_9"},
-  {"tur": "klip", "cikis": "klip/k_gemi.mp4", "kaynak": "img/c_gemi.jpg", "prompt": "the empty sailing ship slowly drifts and rocks on grey waves, torn sails flutter in the wind, mist drifts past, slow camera push in, no people, no text"},
-  {"tur": "resim", "cikis": "img/c_ambar.jpg", "prompt": "1872, inside the dim wooden cargo hold of a 19th century sailing ship, rows of hundreds of neatly stacked wooden barrels, a little seawater on the floor, a shaft of daylight from an open hatch above, eerie and quiet, cinematic, realistic, film grain, no people, no text", "boyut": "portrait_16_9"},
-  {"tur": "resim", "cikis": "img/c_kamara.jpg", "prompt": "1872, small wooden captain's cabin on a 19th century sailing ship, personal belongings left neatly in place, a sea chest, folded clothes, a child's small dress and a wooden toy on the bunk, an oil lamp, quiet and abandoned, soft daylight, cinematic, realistic, film grain, no people, no text", "boyut": "portrait_16_9"},
-  {"tur": "resim", "cikis": "img/c_bos.jpg", "prompt": "1872, wooden deck of a 19th century sailing ship, the empty wooden chocks on the main hatch where a small lifeboat used to be stowed, loose ropes lying on the deck, open cargo hatch covers lying beside it, grey sky, eerie, cinematic, realistic, film grain, no people, no boat, no text", "boyut": "portrait_16_9"},
-  {"tur": "resim", "cikis": "img/c_sonda.jpg", "prompt": "1872, close-up on a wet wooden ship deck: a long iron sounding rod with a measuring line lying next to a partly disassembled old wooden hand pump with its parts scattered, grey daylight, tense, cinematic, realistic, film grain, no people, no text", "boyut": "portrait_16_9"},
-  {"tur": "resim", "cikis": "img/c_filika.jpg", "prompt": "1872, a tiny wooden rowing lifeboat seen from far behind, alone in the middle of the vast grey Atlantic Ocean under a heavy cloudy sky, several small dark silhouettes inside, no faces visible, a sailing ship small in the far distance, lonely and tense, cinematic, realistic, film grain, no text", "boyut": "portrait_16_9"},
-  {"tur": "klip", "cikis": "klip/k_filika.mp4", "kaynak": "img/c_filika.jpg", "prompt": "the tiny lifeboat slowly rises and falls on large grey waves, drifting further away, clouds move, slow camera pull back, no text"}
+  {
+   "tur": "resim",
+   "cikis": "img/c_gemi.jpg",
+   "prompt": "1872, an empty two-masted wooden brigantine sailing ship drifting alone on the grey Atlantic Ocean, sails partly set and torn, nobody on deck, overcast sky, light sea mist, eerie and silent, cinematic wide shot, realistic, film grain, no people, no text, no flags",
+   "boyut": "portrait_16_9"
+  },
+  {
+   "tur": "klip",
+   "cikis": "klip/k_gemi.mp4",
+   "kaynak": "img/c_gemi.jpg",
+   "prompt": "the empty sailing ship slowly drifts and rocks on grey waves, torn sails flutter in the wind, mist drifts past, slow camera push in, no people, no text"
+  },
+  {
+   "tur": "resim",
+   "cikis": "img/c_ambar.jpg",
+   "prompt": "1872, inside the dim wooden cargo hold of a 19th century sailing ship, rows of hundreds of neatly stacked wooden barrels, a little seawater on the floor, a shaft of daylight from an open hatch above, eerie and quiet, cinematic, realistic, film grain, no people, no text",
+   "boyut": "portrait_16_9"
+  },
+  {
+   "tur": "resim",
+   "cikis": "img/c_kamara.jpg",
+   "prompt": "1872, small wooden captain's cabin on a 19th century sailing ship, personal belongings left neatly in place, a sea chest, folded clothes, a child's small dress and a wooden toy on the bunk, an oil lamp, quiet and abandoned, soft daylight, cinematic, realistic, film grain, no people, no text",
+   "boyut": "portrait_16_9"
+  },
+  {
+   "tur": "resim",
+   "cikis": "img/c_bos.jpg",
+   "prompt": "1872, close-up of an empty wooden cradle of two curved wooden chocks on top of the main cargo hatch of a 19th century sailing ship deck, clearly nothing resting in it, cut loose ropes hanging, wet planks, grey stormy sky, eerie and empty, cinematic, realistic, film grain, absolutely no boat, no dinghy, no tub, no people, no text",
+   "boyut": "portrait_16_9"
+  },
+  {
+   "tur": "resim",
+   "cikis": "img/c_sonda.jpg",
+   "prompt": "1872, close-up on wet wooden ship deck planks: a long iron sounding rod with a knotted measuring line lying beside parts of a disassembled old brass and wood hand pump, grey daylight, tense, cinematic, realistic, film grain, no people, no text, no letters, no numbers, no signs",
+   "boyut": "portrait_16_9"
+  },
+  {
+   "tur": "resim",
+   "cikis": "img/c_filika.jpg",
+   "prompt": "1872, a tiny wooden rowing lifeboat seen from far behind, alone in the middle of the vast grey Atlantic Ocean under a heavy cloudy sky, several small dark silhouettes inside, no faces visible, a sailing ship small in the far distance, lonely and tense, cinematic, realistic, film grain, no text",
+   "boyut": "portrait_16_9"
+  },
+  {
+   "tur": "klip",
+   "cikis": "klip/k_filika.mp4",
+   "kaynak": "img/c_filika.jpg",
+   "prompt": "the tiny lifeboat slowly rises and falls on large grey waves, drifting further away, clouds move, slow camera pull back, no text"
+  }
  ]
 }
