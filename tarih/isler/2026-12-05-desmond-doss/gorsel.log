@@ -1,0 +1,8 @@
+tamam: img/c_tepe.jpg 306326
+tamam: img/c_sihhiye.jpg 485285
+tamam: img/c_yarali.jpg 344004
+tamam: img/c_ip.jpg 374931
+tamam: img/c_madalya.jpg 506685
+tamam: klip/k_tepe.mp4 953751
+::warning::klip/k_ip.mp4 üretilemedi: FalClientHTTPError: [{'loc': ['body', 'prompt'], 'msg': 'The content could not be processed because it contained material flagged by a content checker.', 'type': 'content_policy_violation', 'url': 'https://docs.fal.ai/errors#content_policy_violation', 'input': {'prompt': 'the medic slowly lets out the rope hand over ha
+özet: 5 resim, 1 klip, 1 hata
