@@ -1,0 +1,4 @@
+Editör: 1. tur DÜZELT (s3 savaş bağlamı yok + gereksiz virgül → "1945'te Okinawa'da birliği sarp bir tepeden çekilmek zorunda kaldı."; s5 "taşıp" → "taşıyıp"; s6 51 kelime → "Sonunda ..."). 2. tur GEÇTİ (50 kelime).
+Geri anlatım: geçti (1. tur; özet olay özetiyle aynı, takılan cümle yok). Döngü doğal birleşiyor: evet.
+Seslendirme sonrası: zaman.json metinle birebir aynı (51 belirteç), 31,5 sn ham; video 28,9 sn.
+Görsel: Wikimedia zaman aşımı (arşiv görseli yok); fal.ai 5 resim + 1 Wan klibi (k_ip içerik filtresine takıldı, kullanılmadı); c_sihhiye kenardaki tüfek kırpıldı.

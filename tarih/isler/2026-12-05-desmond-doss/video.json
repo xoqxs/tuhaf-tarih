@@ -4,26 +4,138 @@
  "seri_rozet": "",
  "duygu": "epik",
  "tempo": 1.1,
- "kapak": ["Silahsız", "75 asker kurtardı"],
- "vurgu_sahneleri": [0, 4],
- "ses": {"voice_id": "t8fOU8zfPVWFYN34BllH", "model": "eleven_v3"},
+ "kapak": [
+  "Silahsız",
+  "75 asker kurtardı"
+ ],
+ "vurgu_sahneleri": [
+  0,
+  4
+ ],
+ "ses": {
+  "voice_id": "t8fOU8zfPVWFYN34BllH",
+  "model": "eleven_v3"
+ },
  "kapak_sure": 1.3,
  "kuyruk": 0.25,
  "ozet": "Desmond Doss, dini inancı yüzünden silah taşımayı reddeden bir ABD ordusu sıhhiye eriydi. 1945 baharında Okinawa'da birliği Maeda yarı (Hacksaw Ridge) denen sarp tepeden geri çekilince Doss yaralılarla birlikte ateş altında tepede kaldı; yaralıları tek tek uçurumun kenarına taşıyıp iple bağladığı sedyeyle aşağı indirdi. Yaklaşık 75 kişiyi kurtardığı kabul edilir. Ekim 1945'te Onur Madalyası'nı aldı.",
- "eleven_muzik": {"prompt": "Solemn and heroic World War II Pacific front theme: a lone muted trumpet playing a slow hymn-like melody over soft sustained strings, distant low timpani rolls like far artillery, a steady military snare that gradually builds, rising warm brass swells toward an emotional, hopeful climax, then settling on a calm unresolved chord that can loop. Instrumental only, no vocals.", "sure_ms": 34000},
+ "eleven_muzik": {
+  "prompt": "Solemn and heroic World War II Pacific front theme: a lone muted trumpet playing a slow hymn-like melody over soft sustained strings, distant low timpani rolls like far artillery, a steady military snare that gradually builds, rising warm brass swells toward an emotional, hopeful climax, then settling on a calm unresolved chord that can loop. Instrumental only, no vocals.",
+  "sure_ms": 34000
+ },
  "sfx": [
-  {"dosya": "sfx_whoosh.mp3", "sahne": 0, "ofset": 0.0, "sure": 1.2, "seviye": 0.4},
-  {"dosya": "sfx_whoosh.mp3", "sahne": 2, "ofset": 0.0, "sure": 1.2, "seviye": 0.38},
-  {"dosya": "sfx_darbe.mp3", "sahne": 4, "ofset": 0.05, "sure": 2.0, "seviye": 0.55}
+  {
+   "dosya": "sfx_whoosh.mp3",
+   "sahne": 0,
+   "ofset": 0.0,
+   "sure": 1.2,
+   "seviye": 0.4
+  },
+  {
+   "dosya": "sfx_whoosh.mp3",
+   "sahne": 2,
+   "ofset": 0.0,
+   "sure": 1.2,
+   "seviye": 0.38
+  },
+  {
+   "dosya": "sfx_darbe.mp3",
+   "sahne": 4,
+   "ofset": 0.05,
+   "sure": 2.0,
+   "seviye": 0.55
+  }
  ],
  "efekt_seviye": 0,
  "sahneler": [
-  {"metin": "Desmond Doss tek kurşun atmadan yaklaşık yetmiş beş askeri kurtardı.", "gorseller": [{"klip": "klip/k_tepe.mp4"}, {"kart": {"ust": "kurtardığı", "ana": "75 asker", "alt": "tek kurşun atmadan"}}]},
-  {"metin": "İnancı yüzünden silah taşımayı reddedip sıhhiye eri oldu.", "gorseller": [{"dosya": "img/c_sihhiye.jpg"}]},
-  {"metin": "1945'te Okinawa'da birliği sarp bir tepeden çekilmek zorunda kaldı.", "etiket": "Okinawa · 1945", "gorseller": [{"klip": "klip/k_harita.mp4"}, {"dosya": "img/c_tepe.jpg"}]},
-  {"metin": "Doss, yaralılarla birlikte ateş altında tepede kaldı.", "gorseller": [{"dosya": "img/c_yarali.jpg"}]},
-  {"metin": "Onları tek tek uçurumun kenarına taşıyıp iple aşağı indirdi.", "gorseller": [{"dosya": "img/c_ip.jpg"}, {"klip": "klip/k_ip.mp4"}]},
-  {"metin": "Sonunda Amerika'nın en yüksek askerî madalyasını aldı, çünkü...", "etiket": "Yarın: Viyana surları neden düşmedi?", "gorseller": [{"dosya": "img/c_madalya.jpg"}, {"klip": "klip/k_tepe.mp4"}]}
+  {
+   "metin": "Desmond Doss tek kurşun atmadan yaklaşık yetmiş beş askeri kurtardı.",
+   "gorseller": [
+    {
+     "klip": "klip/k_tepe.mp4"
+    },
+    {
+     "kart": {
+      "ust": "kurtardığı",
+      "ana": "75 asker",
+      "alt": "tek kurşun atmadan"
+     }
+    }
+   ]
+  },
+  {
+   "metin": "İnancı yüzünden silah taşımayı reddedip sıhhiye eri oldu.",
+   "gorseller": [
+    {
+     "dosya": "img/c_sihhiye.jpg"
+    }
+   ]
+  },
+  {
+   "metin": "1945'te Okinawa'da birliği sarp bir tepeden çekilmek zorunda kaldı.",
+   "etiket": "Okinawa · 1945",
+   "gorseller": [
+    {
+     "klip": "klip/k_harita.mp4"
+    },
+    {
+     "dosya": "img/c_tepe.jpg"
+    }
+   ]
+  },
+  {
+   "metin": "Doss, yaralılarla birlikte ateş altında tepede kaldı.",
+   "gorseller": [
+    {
+     "dosya": "img/c_yarali.jpg"
+    }
+   ]
+  },
+  {
+   "metin": "Onları tek tek uçurumun kenarına taşıyıp iple aşağı indirdi.",
+   "gorseller": [
+    {
+     "dosya": "img/c_ip.jpg"
+    },
+    {
+     "dosya": "img/c_ip.jpg",
+     "duzen": "detay"
+    }
+   ]
+  },
+  {
+   "metin": "Sonunda Amerika'nın en yüksek askerî madalyasını aldı, çünkü...",
+   "etiket": "Yarın: Osmanlı ordusu Viyana kapısında",
+   "gorseller": [
+    {
+     "dosya": "img/c_madalya.jpg"
+    },
+    {
+     "klip": "klip/k_tepe.mp4"
+    }
+   ]
+  }
  ],
- "seo": {}
+ "seo": {
+  "baslik": "Tek Kurşun Atmadan 75 Asker Kurtardı #shorts",
+  "aciklama": "Sence savaşta silah taşımayı reddetmek cesaret mi, inat mı? Yorumlara yaz.\n\nDesmond Doss'un gerçek hikâyesi (Hacksaw Ridge): dini inancı yüzünden silah taşımayı reddeden ABD ordusu sıhhiye eri Desmond Doss, 1945'te Okinawa'da birliği Maeda yarından çekilince yaralılarla birlikte ateş altında tepede kaldı. Yaralıları tek tek uçurumun kenarına taşıyıp iple bağlı sedyeyle aşağı indirdi; yaklaşık 75 askeri kurtardığı kabul edilir. Ekim 1945'te Onur Madalyası'nı aldı.\n\nSeri: Savaştan Sağ Kurtulanlar ve İnanılmaz Askerler #6 – tüm bölümler oynatma listesinde\nYarın: Viyana Kuşatması (1683) – Osmanlı ordusu Viyana kapısında\n\nKaynaklar: The National WWII Museum, \"Private First Class Desmond Thomas Doss, Medal of Honor\"; NPR, \"The Real 'Hacksaw Ridge' Soldier Saved 75 Souls Without Ever Carrying A Gun\"\nGörseller: yapay zekâ ile üretilmiş canlandırmalardır (gerçek fotoğraf değildir). Harita: Natural Earth (kamu malı).\n\n#desmonddoss #hacksawridge #ikincidünyasavaşı #savaştarihi #gerçekhikaye",
+  "etiketler": [
+   "desmond doss",
+   "desmond doss gerçek hikayesi",
+   "desmond doss true story",
+   "hacksaw ridge",
+   "hacksaw ridge gerçek hikaye",
+   "okinawa savaşı",
+   "silahsız asker",
+   "ikinci dünya savaşı",
+   "savaş hikayeleri",
+   "onur madalyası",
+   "belgesellerim"
+  ],
+  "kaynaklar": [
+   "nationalww2museum.org – Private First Class Desmond Thomas Doss, Medal of Honor",
+   "npr.org – The Real 'Hacksaw Ridge' Soldier Saved 75 Souls"
+  ],
+  "sabit_yorum": "75 sayısı bir uzlaşmadır: Doss kurtardığı kişileri 50 civarında tahmin etti, birliği 100 dedi. Resmî madalya gerekçesi, yaralıları tek tek uçurum kenarına taşıyıp iple indirdiğini yazar. Sence onu tepede kalmaya iten neydi: inanç mı, arkadaşlık mı? 👇"
+ }
 }
