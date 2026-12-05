@@ -32,14 +32,14 @@ YouTube TR arama önerileri + arama sonuçlarındaki Shorts görüntülemeleri:
 - **Tutan başlık kalıpları (rakiplerde):** lakap + olay ("Çöl Kaplanı …"), "… nerede?", "… bulundu mu?", "X'i yenen …", "İki … de sağ çıkan adam", rakam + tek gece ("26 mayın, tek gece").
 
 ## ÖNCELİK SIRASI (havuzdan seçerken önce bunlar; oran ve seri kuralları geçerli)
-1. ~~Fahrettin Paşa~~ 2. ~~Cengiz Han'ın mezarı~~ 3. ~~Tsutomu Yamaguchi~~ 4. ~~Napolyon ve tavşanlar~~ 5. ~~Seyit Onbaşı~~ 6. ~~Entebbe Baskını~~ 7. ~~Vasili Arhipov~~ 8. ~~Mincemeat~~ 9. ~~Nusret~~ 10. ~~Büyük Firar~~ 11. ~~Valkür~~ 12. ~~Fatih gemileri karadan~~ 13. ~~Simo Häyhä~~ 14. ~~Stanislav Petrov~~ 15. Desmond Doss (SIRADAKİ) 16. Viyana kuşatması neden başarısız oldu? 17. ~~Dyatlov Geçidi~~ 18. Hayalet Ordu 19. ~~Malazgirt'te esir düşen imparator~~ 20. ~~Kut'ül Amare~~ 21. ~~Alcatraz'dan kaçış~~ 22. ~~Hitler neden İsviçre'ye saldırmadı?~~ 23. ~~Çar Bombası~~ 24. Cem Sultan 25. Kayıp Norfolk alayı
+1. ~~Fahrettin Paşa~~ 2. ~~Cengiz Han'ın mezarı~~ 3. ~~Tsutomu Yamaguchi~~ 4. ~~Napolyon ve tavşanlar~~ 5. ~~Seyit Onbaşı~~ 6. ~~Entebbe Baskını~~ 7. ~~Vasili Arhipov~~ 8. ~~Mincemeat~~ 9. ~~Nusret~~ 10. ~~Büyük Firar~~ 11. ~~Valkür~~ 12. ~~Fatih gemileri karadan~~ 13. ~~Simo Häyhä~~ 14. ~~Stanislav Petrov~~ 15. ~~Desmond Doss~~ 16. Viyana kuşatması neden başarısız oldu? (SIRADAKİ) 17. ~~Dyatlov Geçidi~~ 18. Hayalet Ordu 19. ~~Malazgirt'te esir düşen imparator~~ 20. ~~Kut'ül Amare~~ 21. ~~Alcatraz'dan kaçış~~ 22. ~~Hitler neden İsviçre'ye saldırmadı?~~ 23. ~~Çar Bombası~~ 24. Cem Sultan 25. Kayıp Norfolk alayı
 Savaş dışı seriler bu sıralamadan bağımsız, oranı korumak için araya girer.
 
 ## SIRADAKİ (ertesi günün konusu – her video bunu sonunda duyurur)
-- 2026-12-05: Desmond Doss: silah taşımayı reddeden sıhhiye eri, Okinava'da (Mayıs 1945, Maeda yarı/'Hacksaw Ridge') yaralı askerleri tek tek uçurumdan indirerek kurtardı; Onur Madalyası (seri: Savaştan Sağ Kurtulanlar ve İnanılmaz Askerler, F #6). Mary Celeste videosu ekranda 'Yarın: Silah taşımadan 75 kişiyi kurtaran asker' diye duyurdu. KISA FORMAT. Heyecan testi: ölüm kalım (ateş altında tek başına) + zaman baskısı (bir gece/saatler). SEO: 'desmond doss', 'desmond doss true story', 'hacksaw ridge' (öneri listesinde var). 75 rakamını (resmî alıntı ~75, Doss'un tahmini 50) iki kaynakla doğrula; tartışmalıysa 'yaklaşık' de. Vahşet ayrıntısı YOK.
+- 2026-12-06: Viyana Kuşatması (1683): Osmanlı ordusu iki ay Viyana surlarını kuşattı, lağımcılar surları delmek üzereydi; son anda gelen yardım ordusu (12 Eylül 1683) sonucu değiştirdi (seri: Osmanlı ve Türk Savaş Tarihinden Bilinmeyenler, G). Doss videosu ekranda 'Yarın: Osmanlı ordusu Viyana kapısında' diye duyurdu. KISA FORMAT. Heyecan testi: büyük sonuç + zaman baskısı (surlar düşmek üzere, son gün). SEO: 'viyana kuşatması', 'viyana kuşatması neden başarısız oldu', '2. viyana kuşatması'. Millî kahraman kuralı: Osmanlı askerleri saygı ve gururla anlatılır (lağımcıların ustalığı, ordunun Viyana kapısına dayanması); küçümseyici ya da 'bozgun' vurgulu dil YOK, tartışmalı rakam söylenmez.
 
 ## Kanalda daha önce işlenmiş konular (TEKRAR YOK)
-Wojtek (savaşa katılan ayı) · Nyos Gölü · Neft Daşları · barutun icadı · Karasakal · patates cipsi · uçak çalan adam · Emu Savaşı · 38 dakikalık Zanzibar Savaşı · 1518 dans vebası · Pepsi'nin denizaltıları · Eyfel Kulesi'ni satan adam · koşu bandı · AK-47 · dondurma · espresso · Emily Rose · Mu kıtası · çöpteki bitcoin · Kola süper derin kuyusu · Boston pekmez seli · "ilk kitle imha silahı" · zorbalık · 1904 olimpiyat maratonu · Hiroo Onoda · Fahrettin Paşa · Cengiz Han'ın mezarı · Tsutomu Yamaguchi · Napolyon ve tavşanlar · Seyit Onbaşı · Entebbe Baskını · Vasili Arhipov · Dyatlov Geçidi · Mincemeat Operasyonu · Nusret · Büyük Firar (Stalag Luft III) · Fatih'in gemileri karadan yürütmesi · Alcatraz'dan kaçış · Hitler neden İsviçre'ye saldırmadı (Tannenbaum) · Malazgirt (Alparslan ve Romen Diyojen) · Simo Häyhä (Beyaz Ölüm) · Valkür (Hitler'e 20 Temmuz suikastı) · Stanislav Petrov (1983 yanlış alarm) · Kut'ül Amare (para teklifi ve teslim) · Çar Bombası · Mary Celeste
+Wojtek (savaşa katılan ayı) · Nyos Gölü · Neft Daşları · barutun icadı · Karasakal · patates cipsi · uçak çalan adam · Emu Savaşı · 38 dakikalık Zanzibar Savaşı · 1518 dans vebası · Pepsi'nin denizaltıları · Eyfel Kulesi'ni satan adam · koşu bandı · AK-47 · dondurma · espresso · Emily Rose · Mu kıtası · çöpteki bitcoin · Kola süper derin kuyusu · Boston pekmez seli · "ilk kitle imha silahı" · zorbalık · 1904 olimpiyat maratonu · Hiroo Onoda · Fahrettin Paşa · Cengiz Han'ın mezarı · Tsutomu Yamaguchi · Napolyon ve tavşanlar · Seyit Onbaşı · Entebbe Baskını · Vasili Arhipov · Dyatlov Geçidi · Mincemeat Operasyonu · Nusret · Büyük Firar (Stalag Luft III) · Fatih'in gemileri karadan yürütmesi · Alcatraz'dan kaçış · Hitler neden İsviçre'ye saldırmadı (Tannenbaum) · Malazgirt (Alparslan ve Romen Diyojen) · Simo Häyhä (Beyaz Ölüm) · Valkür (Hitler'e 20 Temmuz suikastı) · Stanislav Petrov (1983 yanlış alarm) · Kut'ül Amare (para teklifi ve teslim) · Çar Bombası · Mary Celeste · Desmond Doss
 
 ---------------------------------------------------------------- SAVAŞ / ASKERÎ (~%70)
 
@@ -104,14 +104,14 @@ Wojtek (savaşa katılan ayı) · Nyos Gölü · Neft Daşları · barutun icad�
 - [ ] "Deli" Jack Churchill: II. Dünya Savaşı'nda kılıç ve gaydayla savaşan subay
 - [ ] Adrian Carton de Wiart: "ölmeyen" general
 - [x] 2026-11-20 Simo Häyhä: "Beyaz Ölüm" ve Kış Savaşı (vahşet ayrıntısı yok)
-- [ ] Desmond Doss: silah taşımayı reddedip 75 kişiyi kurtaran asker (SIRADAKİ 2026-12-05)
+- [x] 2026-12-05 Desmond Doss: silah taşımayı reddedip 75 kişiyi kurtaran asker
 - [ ] Witold Pilecki: Auschwitz'e gönüllü giren adam (saygılı dil)
 - [ ] Violet Jessop: Titanic, Olympic ve Britannic'ten kurtulan hemşire — "titanik"
 
 ## G. Osmanlı ve Türk Savaş Tarihinden Bilinmeyenler (kaynak: TDV İA, üniversite yayınları)
 - [x] 2026-11-08 Fahrettin Paşa: savaş bittiği halde Medine'yi teslim etmeyen "Çöl Kaplanı"
 - [x] 2026-11-16 Fatih gemileri karadan nasıl yürüttü? — "istanbulun fethi"
-- [ ] Viyana kuşatması neden başarısız oldu? (1683) — doğrudan aranan soru
+- [ ] Viyana kuşatması neden başarısız oldu? (1683) — doğrudan aranan soru (SIRADAKİ 2026-12-06)
 - [ ] Kanuni'nin Fransa kralına mektubu (1526): neden yazıldı, ne diyordu? — doğrudan aranan
 - [x] 2026-11-19 Malazgirt: Bizans imparatorunun esir düşmesi ve Alparslan'ın kararı — "malazgirt 1071"
 - [ ] Cem Sultan: Avrupa'da esir tutulan Osmanlı şehzadesi
