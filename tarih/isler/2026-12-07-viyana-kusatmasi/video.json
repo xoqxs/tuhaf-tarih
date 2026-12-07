@@ -1,0 +1,122 @@
+{
+ "slug": "2026-12-07-viyana-kusatmasi",
+ "seri": "Osmanlı ve Türk Savaş Tarihinden Bilinmeyenler",
+ "seri_rozet": "",
+ "duygu": "gerilim",
+ "tempo": 1.1,
+ "kapak": [
+  "Viyana",
+  "son sabah"
+ ],
+ "vurgu_sahneleri": [
+  0,
+  4
+ ],
+ "ses": {
+  "voice_id": "t8fOU8zfPVWFYN34BllH",
+  "model": "eleven_v3"
+ },
+ "kapak_sure": 1.3,
+ "kuyruk": 0.25,
+ "ozet": "1683 yazında Sadrazam Kara Mustafa Paşa komutasındaki Osmanlı ordusu Habsburg başkenti Viyana'yı yaklaşık iki ay kuşattı. Osmanlı lağımcıları surların altına tünel kazıp barut yerleştirdi; ağustos sonunda birkaç surda gedik açıldı, savunucular gedikleri aceleyle barikatlarla kapattı ve şehir düşmek üzereydi. 12 Eylül sabahı Sobieski ve Lorraine'in yönettiği Leh ve Alman yardım ordusu Viyana tepelerinden saldırdı. On beş saat süren savaşın sonunda Osmanlı ordusu kuşatmayı kaldırıp çekildi.",
+ "eleven_muzik": {
+  "prompt": "Tense 17th century siege theme: slow heavy frame drum heartbeat, a distant reed pipe playing a haunting modal melody, low cello ostinato digging deeper and deeper, metallic scraping textures, tension rising steadily with layered war drums, a sudden full stop at the peak, then a single sustained low note that can loop. Instrumental only, no vocals.",
+  "sure_ms": 34000
+ },
+ "sfx": [
+  {
+   "dosya": "sfx_whoosh.mp3",
+   "sahne": 0,
+   "ofset": 0.0,
+   "sure": 1.2,
+   "seviye": 0.4
+  },
+  {
+   "dosya": "sfx_darbe.mp3",
+   "sahne": 2,
+   "ofset": 0.05,
+   "sure": 2.0,
+   "seviye": 0.55
+  },
+  {
+   "dosya": "sfx_whoosh.mp3",
+   "sahne": 4,
+   "ofset": 0.0,
+   "sure": 1.2,
+   "seviye": 0.4
+  }
+ ],
+ "efekt_seviye": 0,
+ "sahneler": [
+  {
+   "metin": "İki aylık kuşatmanın sonunda Osmanlı ordusu Viyana'yı neredeyse almıştı.",
+   "gorseller": [
+    {
+     "klip": "klip/k_harita.mp4"
+    },
+    {
+     "dosya": "img/a9.jpg",
+     "duzen": "cerceve"
+    }
+   ]
+  },
+  {
+   "metin": "Osmanlı lağımcıları surların altına tünel kazıp barut yerleştirdi.",
+   "gorseller": [
+    {
+     "klip": "klip/k_tunel.mp4"
+    },
+    {
+     "dosya": "img/c_tunel.jpg",
+     "duzen": "detay"
+    }
+   ]
+  },
+  {
+   "metin": "Ağustos sonunda patlamalar surlarda gedik açtı.",
+   "gorseller": [
+    {
+     "dosya": "img/a8.jpg"
+    }
+   ],
+   "etiket": "Viyana · 1683"
+  },
+  {
+   "metin": "Savunucular gedikleri barikatlarla kapatıp direndi.",
+   "gorseller": [
+    {
+     "dosya": "img/c_barikat.jpg"
+    }
+   ]
+  },
+  {
+   "metin": "Derken on iki Eylül sabahı Leh ve Alman yardım ordusu saldırdı.",
+   "gorseller": [
+    {
+     "dosya": "img/a6.jpg"
+    },
+    {
+     "dosya": "img/a2.jpg"
+    }
+   ]
+  },
+  {
+   "metin": "On beş saatlik savaşın sonunda Osmanlı ordusu çekildi.",
+   "gorseller": [
+    {
+     "dosya": "img/a1.jpg"
+    }
+   ]
+  },
+  {
+   "metin": "Oysa o sabaha kadar...",
+   "gorseller": [
+    {
+     "klip": "klip/k_harita.mp4"
+    }
+   ],
+   "etiket": "Yarın: Şişme tanklarla kurulan sahte ordu"
+  }
+ ],
+ "seo": {}
+}

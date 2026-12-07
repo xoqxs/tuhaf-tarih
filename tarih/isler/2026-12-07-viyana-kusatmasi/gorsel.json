@@ -1,0 +1,22 @@
+{
+ "ogeler": [
+  {
+   "tur": "resim",
+   "cikis": "img/c_tunel.jpg",
+   "prompt": "1683, inside a narrow dark earthen siege tunnel lit by a single oil lamp, Ottoman sappers in period clothing seen from behind digging with short picks toward a massive stone wall foundation, wooden props holding the ceiling, several wooden gunpowder barrels stacked, dust in the air, cinematic, realistic, film grain, warm low light, no visible faces, no text",
+   "boyut": "portrait_16_9"
+  },
+  {
+   "tur": "klip",
+   "cikis": "klip/k_tunel.mp4",
+   "kaynak": "img/c_tunel.jpg",
+   "prompt": "the lamp flame flickers, dust falls slowly from the tunnel ceiling, the sappers keep digging, slow camera push forward along the tunnel, no text"
+  },
+  {
+   "tur": "resim",
+   "cikis": "img/c_barikat.jpg",
+   "prompt": "1683 Vienna, a breach in a massive baroque brick fortress wall filled with smoke, 17th century defenders seen from behind piling wooden beams, barrels and earth sacks to block the gap, dusk light, cinematic wide vertical shot, realistic, film grain, no blood, no visible faces, no text",
+   "boyut": "portrait_16_9"
+  }
+ ]
+}
